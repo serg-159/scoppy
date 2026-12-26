@@ -1,5 +1,5 @@
 # scoppy
-прошивка и программа под вин 11 не совместим с оригиналом
+
 # FScope Oscilloscope для FScope-250k5-v2 Rev 4 / FSCOPE-500K (RP2040)
 
 Собственная прошивка для платы осциллографа FScope-250k5-v2 Rev 4 (FSCOPE-500K, Raspberry Pi Pico / RP2040)
